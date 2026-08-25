@@ -1,0 +1,36 @@
+1- Install Anaconda
+
+2- Open Anaconda -> Go to Environment -> Open New Environment with + symbol below -> Give the name as the name of your Project -> Select Highest Python Version only
+
+3- In Anaconda Go to New Environment created by you -> Click on Play Button -> Select Open Terminal -> In the Terminal do the following 
+
+pip install imutils
+
+pip install keras
+
+pip install tensorflow
+
+pip install opencv-python
+
+pip install scikit-image
+
+pip install scikit-fuzzy
+
+pip install scikit-learn
+
+pip install tk
+
+pip install pillow
+
+pip install matplotlib
+
+pip install tqdm
+
+pip install reportlab
+
+Close the terminal
+
+4- Open the directory where project files(gui.py) are there -> Go to top & copy the path
+5- To run the project: In Anaconda Go to New Environment created by you -> Click on Play Button -> Select Open Terminal -> Type cd <copied path of project>
+
+
